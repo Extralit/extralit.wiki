@@ -2,7 +2,7 @@
 
 ## Join us to contribute to Extralit's development this summer!
 
--Here are the projects available for contributors:
+Here are the projects available for contributors:
 
 - [Enhance PDF Table Extraction Pipeline](#project-idea-1-enhance-pdf-table-extraction-pipeline)
 - [Data Integration Pipeline for Collaborative Data Extraction](#project-idea-2-data-integration-pipeline-for-collaborative-data-extraction)
