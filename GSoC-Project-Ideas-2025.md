@@ -1,7 +1,6 @@
-# Extralit
+# Extralit Google Summer of Code Project Ideas (2025)
 
-### Join us to contribute to Extralit's development this summer!
-
+Join us to contribute to Extralit's development this summer!
 Here are the projects available for GSoC contributors:
 
 - Project #1: [Enhance PDF Table Extraction Pipeline](#project-idea-1-enhance-pdf-table-extraction-pipeline)
