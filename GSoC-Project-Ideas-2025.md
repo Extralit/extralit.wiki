@@ -33,7 +33,7 @@ Extralit currently has table extraction capabilities using a number of Vision Tr
 
 - Improved table extraction component with higher accuracy on complex scientific tables
 - Enhanced ability to maintain relationships between table elements (headers, rows, cells)
-- Integration with Extralit's workflow orchestration system (Project Idea #2)
+- Integration with Extralit's workflow orchestration system [(Project Idea #2)](#project-idea-2-data-integration-pipeline-for-collaborative-data-extraction)
 - Documentation and examples demonstrating the improved capabilities
 - Test suite with evaluation metrics for assessing extraction quality
 
@@ -102,7 +102,6 @@ Extralit currently manages extraction through individual annotation records, but
 - [Argilla Record Annotation Documentation](https://docs.argilla.io/latest/how_to_guides/distribution/)
 - [Extralit Documentation](https://docs.extralit.ai)
 - [Metaflow Documentation](https://metaflow.org)
-
 
 
 
