@@ -2,12 +2,13 @@
 
 ### Join us to contribute to Extralit's development this summer!
 
-Here are the projects available for contributors:
+Here are the projects available for GSoC contributors:
 
 - Project #1: [Enhance PDF Table Extraction Pipeline](#project-idea-1-enhance-pdf-table-extraction-pipeline)
 - Project #2: [Data Integration Pipeline for Collaborative Data Extraction](#project-idea-2-data-integration-pipeline-for-collaborative-data-extraction)
 - Project #3: [Interactive Schema Editor UI](#project-idea-3-interactive-schema-editor-ui)
 - Project #4: [Optimized LLM Extraction with Specialized Models](#project-idea-4-optimized-llm-extraction-with-specialized-models)
+- Project #5: [Cloud Infrastructure and Model Serving Pipeline](#project-idea-5-cloud-infrastructure-and-model-serving-pipeline)
 
 ### License
 
@@ -127,7 +128,7 @@ Currently, Extralit schemas must be defined programmatically using Python or the
 ### Tasks
 
 - Research and document common extraction schema patterns across 3-5 scientific domains
-- Co-design an intuitive UI for schema creation based on user research and user interviews
+- Collaborate on designing and developing a user-friendly schema creation UI, guided by insights from UX research
 - Implement a front-end interface using Vue.js/TypeScript or other web component frameworks
 - Create interactive components for defining entities, attributes, and relationships definition
 - Develop real-time validation and preview capabilities
@@ -204,3 +205,49 @@ Extralit currently relies on LLM structured outputs for data extraction using Ll
 
 ### References
 - [BAML](https://github.com/BoundaryML/baml)
+- [Vector store search](https://docs.llamaindex.ai/en/stable/examples/vector_stores/ElasticsearchIndexDemo/)
+
+## Project Idea 5: Cloud Infrastructure and Model Serving Pipeline
+
+### Abstract
+Build a robust, scalable infrastructure for deploying Extralit's ML models and services across multiple environments, from development to production. This project will enhance existing CI/CD pipelines, extend Kubernetes orchestration on Google Cloud Platform (GCP), and create democratized deployment options through Hugging Face Spaces. The focus will be on implementing comprehensive monitoring and observability solutions while optimizing model serving performance across diverse deployment scenarios.
+
+### Current State
+Extralit uses GitHub Codespaces for development environment setup with Kubernetes and has implemented GitHub Actions for CI/CD. While infrastructure-as-code templates exist for reproducible environments, the project lacks dedicated centralized deployment monitoring and observability tools. There is a way for community users to use a lightweight version of Extralit on platforms like Hugging Face Spaces, but the current model serving infrastructure doesn't scale efficiently or is highly available.
+
+### Tasks
+- Implement comprehensive monitoring and observability solutions for ML model performance and infrastructure health
+- Extend existing Kubernetes configurations to optimize for different workload types (batch processing, real-time inference) and compute backends (CPU, GPU, TPU)
+- Create simplified deployment configurations for Hugging Face Spaces to enable community access
+- Develop performance optimization strategies for model serving in both cloud and resource-constrained environments
+- Design dashboards that provide insights into system performance, model metrics, and resource utilization
+- Automate scaling policies based on workload patterns and resource efficiency
+
+### Expected Outcomes
+- Comprehensive monitoring and observability stack integrated with Kubernetes deployments
+- Performance-optimized Kubernetes configurations for different workload types
+- Streamlined deployment process for Hugging Face Spaces with minimal resource requirements
+- Centralized logging and alerting system with actionable notifications
+- Interactive dashboards for visualizing system performance and model metrics
+- Documentation covering monitoring, scaling, and deployment optimizations
+- Performance benchmarks comparing different deployment configurations
+
+### Details
+- Prerequisites:
+  - Experience with Kubernetes and container orchestration
+  - Familiarity with observability tools (Prometheus, Grafana, etc.)
+  - Knowledge of Google Cloud Platform services
+  - Understanding of ML model serving requirements and optimization techniques
+  - Experience with monitoring infrastructure and metrics collection
+  - Familiarity with logging systems and log aggregation
+- Duration: 175 hours
+- Complexity: Medium
+- Project Type: Infrastructure/Automation
+- Potential Mentor(s): Jonny Tran
+
+### References
+- [Hugging Face Spaces Documentation](https://huggingface.co/docs/hub/spaces)
+- [Google Kubernetes Engine Documentation](https://cloud.google.com/kubernetes-engine/docs)
+- [Prometheus Documentation](https://prometheus.io/docs/introduction/overview/)
+- [Grafana Documentation](https://grafana.com/docs/)
+- [OpenTelemetry for Observability](https://opentelemetry.io/docs/)
