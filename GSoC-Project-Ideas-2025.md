@@ -33,7 +33,7 @@ Extralit currently has table extraction capabilities using a number of Vision Tr
 
 - Improved table extraction component with higher accuracy on complex scientific tables
 - Enhanced ability to maintain relationships between table elements (headers, rows, cells)
-- Integration with Extralit's workflow orchestration system [(Project Idea #2)](#project-idea-2-data-integration-pipeline-for-collaborative-data-extraction)
+- Integration with Extralit's workflow orchestration system ([Project Idea #2](#project-idea-2-data-integration-pipeline-for-collaborative-data-extraction))
 - Documentation and examples demonstrating the improved capabilities
 - Test suite with evaluation metrics for assessing extraction quality
 
@@ -176,7 +176,7 @@ Extralit currently relies on LLM structured outputs for data extraction using Ll
 - Reduced computational costs through selective use of smaller specialized models
 - A flexible pipeline that can incorporate both general and specialized models
 - Comprehensive evaluation framework with performance metrics
-- Integration with Extralit's workflow orchestration system (Project Idea #2)
+- Integration with Extralit's workflow orchestration system ([Project Idea #2](#project-idea-2-data-integration-pipeline-for-collaborative-data-extraction))
 - Reports of optimization techniques and benchmarking results
 
 
