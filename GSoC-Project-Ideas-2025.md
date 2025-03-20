@@ -52,9 +52,9 @@ Extralit currently has table extraction capabilities using a number of Vision Tr
 
 ### References
 
+- [Marker Documentation](https://github.com/VikParuchuri/marker)
 - [PyMuPDF Documentation](https://pymupdf.readthedocs.io/)
-- [Extralit Documentation](https://docs.extralit.ai)
-- [Table Extraction Research Papers](https://github.com/extralit/table-extraction-papers)
+- [Table-Transformer Research](https://openaccess.thecvf.com/content/CVPR2022/html/Smock_PubTables-1M_Towards_Comprehensive_Table_Extraction_From_Unstructured_Documents_CVPR_2022_paper.html)
 
 
 
@@ -99,11 +99,10 @@ Extralit currently manages extraction through individual annotation records, but
 
 ### References
 
-
+- [Argilla Record Annotation Documentation](https://docs.argilla.io/latest/how_to_guides/distribution/)
 - [Extralit Documentation](https://docs.extralit.ai)
-- [LlamaIndex Documentation](https://docs.llamaindex.ai/)
-- [Airflow Documentation](https://airflow.apache.org/docs/)
-- [Vue.js Documentation](https://vuejs.org/)
+- [Metaflow Documentation](https://metaflow.org)
+
 
 
 
