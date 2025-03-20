@@ -1,4 +1,3 @@
-```md
 ## Project Idea 1: Enhance PDF Table Extraction Pipeline
 
 ### Abstract
@@ -45,9 +44,9 @@ Extralit currently has table extraction capabilities using a number of Vision Tr
 - [PyMuPDF Documentation](https://pymupdf.readthedocs.io/)
 - [Extralit Documentation](https://docs.extralit.ai)
 - [Table Extraction Research Papers](https://github.com/extralit/table-extraction-papers)
-```
 
-```md
+
+
 ## Project Idea 2: Data Integration Pipeline for Collaborative Data Extraction
 
 ### Abstract
@@ -94,9 +93,9 @@ Extralit currently manages extraction through individual annotation records, but
 - [LlamaIndex Documentation](https://docs.llamaindex.ai/)
 - [Airflow Documentation](https://airflow.apache.org/docs/)
 - [Vue.js Documentation](https://vuejs.org/)
-```
 
-```md
+
+
 ## Project Idea 3: Interactive Schema Editor UI
 
 ### Abstract
@@ -144,9 +143,9 @@ Currently, Extralit schemas must be defined programmatically using Python or the
 - Pandera Documentation: https://pandera.readthedocs.io/en/stable/dataframe_models.html
 - Figma (for UI design): https://www.figma.com/
 
-```
 
-```md
+
+
 ## Project Idea 4: Optimized LLM Extraction with Specialized Models
 
 ### Abstract
@@ -187,4 +186,3 @@ Extralit currently relies on LLM structured outputs for data extraction using Ll
 
 ### References
 - [BAML](https://github.com/BoundaryML/baml)
-```
