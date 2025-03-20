@@ -1,3 +1,14 @@
+# Extralit
+
+### License
+
+MIT: https://github.com/extralit/extralit/blob/main/LICENSE
+
+### Code of Conduct
+
+https://github.com/extralit/.github/blob/main/CODE_OF_CONDUCT.md
+
+
 ## Project Idea 1: Enhance PDF Table Extraction Pipeline
 
 ### Abstract
