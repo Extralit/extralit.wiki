@@ -11,11 +11,11 @@ Here are the projects available for GSoC contributors:
 
 ### License
 
-MIT: https://github.com/extralit/extralit/blob/main/LICENSE
+Apache 2.0: https://github.com/extralit/extralit/blob/main/LICENSE
 
 ### Code of Conduct
 
-https://github.com/extralit/.github/blob/main/CODE_OF_CONDUCT.md
+https://github.com/extralit/extralit/blob/develop/CODE_OF_CONDUCT.md
 
 
 ## Project Idea 1: Enhance PDF Table Extraction Pipeline
