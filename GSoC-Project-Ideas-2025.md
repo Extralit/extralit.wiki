@@ -4,10 +4,10 @@
 
 Here are the projects available for contributors:
 
-- [Enhance PDF Table Extraction Pipeline](#project-idea-1-enhance-pdf-table-extraction-pipeline)
-- [Data Integration Pipeline for Collaborative Data Extraction](#project-idea-2-data-integration-pipeline-for-collaborative-data-extraction)
-- [Interactive Schema Editor UI](#project-idea-3-interactive-schema-editor-ui)
-- [Optimized LLM Extraction with Specialized Models](#project-idea-4-optimized-llm-extraction-with-specialized-models)
+- Project #1: [Enhance PDF Table Extraction Pipeline](#project-idea-1-enhance-pdf-table-extraction-pipeline)
+- Project #2: [Data Integration Pipeline for Collaborative Data Extraction](#project-idea-2-data-integration-pipeline-for-collaborative-data-extraction)
+- Project #3: [Interactive Schema Editor UI](#project-idea-3-interactive-schema-editor-ui)
+- Project #4: [Optimized LLM Extraction with Specialized Models](#project-idea-4-optimized-llm-extraction-with-specialized-models)
 
 ### License
 
