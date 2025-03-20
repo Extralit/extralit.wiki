@@ -1,1 +1,0 @@
-Check out our GSoC Project Ideas offered this year
