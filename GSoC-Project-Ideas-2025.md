@@ -1,6 +1,6 @@
 # Extralit
 
-## Join us to contribute to Extralit's development this summer!
+### Join us to contribute to Extralit's development this summer!
 
 Here are the projects available for contributors:
 
