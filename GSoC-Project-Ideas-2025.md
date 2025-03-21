@@ -3,11 +3,9 @@
 Join us to contribute to Extralit's development this summer!
 Here are the projects available for GSoC contributors:
 
-- Project #1: [Enhance PDF Table Extraction Pipeline](#project-idea-1-enhance-pdf-table-extraction-pipeline)
+- Project #1: [Enhanced AI OCR Extraction Pipeline](#project-idea-1-enhanced-ai-ocr-extraction-pipeline)
 - Project #2: [Data Integration Pipeline for Collaborative Data Extraction](#project-idea-2-data-integration-pipeline-for-collaborative-data-extraction)
 - Project #3: [Interactive Schema Editor UI](#project-idea-3-interactive-schema-editor-ui)
-- Project #4: [Optimized LLM Extraction with Specialized Models](#project-idea-4-optimized-llm-extraction-with-specialized-models)
-- Project #5: [Cloud Infrastructure and Model Serving Pipeline](#project-idea-5-cloud-infrastructure-and-model-serving-pipeline) 
 
 ### License
 
@@ -18,44 +16,42 @@ Apache 2.0: https://github.com/extralit/extralit/blob/main/LICENSE
 https://github.com/extralit/extralit/blob/develop/CODE_OF_CONDUCT.md
 
 
-## Project Idea 1: Enhance PDF Table Extraction Pipeline
+## Project Idea 1: Enhanced AI OCR Extraction Pipeline
 
 ### Abstract
 
-Scientific literature often contains critical data in complex tables and figures that are difficult to extract accurately. This project aims to enhance Extralit's PDF table extraction pipeline by implementing improved algorithms for table detection, structure recognition, and content extraction from scientific papers. The goal is to deploy a new PDF processing server with increased speed and extraction accuracy for complex table formats commonly found in research papers.
+Scientific literature often contains critical data in complex tables and figures that are difficult to extract accurately. This project aims to enhance Extralit's OCR pipeline by implementing improved algorithms for table detection, document structure recognition, and content extraction from PDF of scientific papers. The goal is to deploy a new PDF processing server with increased speed and extraction accuracy for complex table formats commonly found in life science research papers.
 
 ### Current State
 
-Extralit currently has table extraction capabilities using a number of Vision Transformers ML models, but cannot reach 100% accuracy in extracting complex table formats, which often required additional human annotation. The extraction pipeline also needs improvements to quickly process hundreds of research papers at cheaper costs.
+Extralit currently has table extraction capabilities using a number of Vision Transformers ML models, but cannot reach 100% accuracy in extracting complex table formats, which often required additional human annotation. The extraction pipeline also can extract the body text content, but needs improvements to quickly process hundreds of research papers at cheaper costs.
 
 ### Tasks
 
-- Explore Vision-Language Models (VLMs) and traditional machine learning (ML) approaches for structured table extraction.
-- Implement a table extraction algorithm utilizing a combination of models to better identify and extract tables in PDFs
-- Parse outputs from the extraction algorithm to handle varied document layouts, complex tables, and detect table headers
-- Create a post-processing pipeline to clean and normalize extracted table data
-- Integrate with Extralit's schema-driven extraction data pipeline and PDF annotation UI
-- Run evaluation metrics to measure latency, costs and accuracy against human-annotated gold standards
-- Stretch goal: Explore techniques to extract data from data visualizations in figures
+- Explore Vision-Language Models (VLMs) and traditional machine learning (ML) approaches for structured text and table extraction
+- Implement a document OCR pipeline utilizing a combination of SaaS APIs, LLMs, and Vision Transformers models to better identify and extract tables in PDFs
+- Create a post-processing pipeline to parse outputs from the extraction algorithm that preserves the document structure and headings across a variety of document layouts
+- Set up robust model serving that integrates with existing data pipeline
+- Run evaluation metrics and create performance benchmarks to measure latency, costs and accuracy against human-annotated gold standards
+- Stretch goal: Explore techniques and implement a minimum viable solution to extract data from data visualizations in figures, using LLMs
 
 ### Expected Outcomes
 
-- Improved table extraction component with higher accuracy on complex scientific tables
-- Enhanced ability to maintain relationships between table elements (headers, rows, cells)
-- Integration with Extralit's workflow orchestration system ([Project Idea #2](#project-idea-2-data-integration-pipeline-for-collaborative-data-extraction))
-- Documentation and examples demonstrating the improved capabilities
+- A robust API endpoint to a PDF extraction pipeline with hallucination-free text OCR and improved table extraction accuracy on complex scientific tables and figures
+- An API endpoint to enable users on the Extralit web UI to monitor progress, correct OCR outputs if needed, and integrate with Extralit's data storage stack
+- Documentation and examples to reproducibly deploy the pipeline on cloud platforms
 - Test suite with evaluation metrics for assessing extraction quality
 
 ### Details
 
 - Prerequisites:
-  - Python programming experience
-  - Experience with image processing or computer vision libraries (OpenCV, pdf2image)
-  - Familiarity with PDF parsing libraries (Marker, PyMuPDF, PDFMiner)
-  - Understanding of document structure analysis
-  - Basic knowledge of machine learning (optional but helpful)
-- Duration: 350 hours
-- Complexity: High
+  - Back-end software engineering experience (Python, TS)
+  - Interest in scientific document and PDF parsing libraries
+  - Basic knowledge of machine learning
+  - Experience building GPU-accelerated data pipeline (optional but helpful)
+  - Experience with image processing or computer vision libraries (optional but helpful)
+- Duration: 175 hours
+- Complexity: Medium
 - Project Type: Core development
 - Potential Mentor(s): Jonny Tran
 
@@ -86,9 +82,8 @@ Extralit currently manages extraction through individual annotation records, but
 
 
 ### Expected Outcomes
-- A complete data workflow orchestration system integrated with Extralit's backend
+- A complete data workflow orchestration system that allows users to add/remove documents and schemas
 - Web-based dashboard providing real-time extraction progress visualization
-- Automated dataset generation and updating based on annotation changes
 - Clear data provenance tracking linking dataset values to specific annotations
 - Documentation and tutorials for using the orchestration system
 
@@ -96,11 +91,10 @@ Extralit currently manages extraction through individual annotation records, but
 ### Details
 
 - Prerequisites:
-  - Experience with data pipeline design and ETL processes
-  - Familiarity with workflow orchestration tools (Airflow, Flyte, Metaflow, etc.)
-  - Knowledge of web application development (Vue.js preferred)
-  - Skills in data modeling and database design
+  - Experience with data pipeline design and ETL (e.g. Pandas, SQL)
+  - Familiarity with any workflow orchestration tool (e.g. Airflow, Flyte, Metaflow, etc.)
   - Understanding of RESTful API design
+  - Knowledge in data modeling and database design
 - Duration: 350 hours
 - Complexity: High
 - Project Type: Core development
@@ -137,8 +131,8 @@ Currently, Extralit schemas must be defined programmatically using Python or the
 
 ### Expected Outcomes
 
-- A fully functional visual schema editor integrated with Extralit web UI
-- Support for all schema features available in the programmatic API
+- A fully functional visual schema editor integrated with Extralit web app
+- UI support for 90% schema features available in the schema definition language
 - User documentation and tutorials for the schema editor
 - Usability testing results and improvements based on feedback
 - Comprehensive test suite ensuring reliability and correctness
@@ -160,93 +154,3 @@ Currently, Extralit schemas must be defined programmatically using Python or the
 - Vue.js Documentation: https://vuejs.org/
 - Pandera Documentation: https://pandera.readthedocs.io/en/stable/dataframe_models.html
 - Figma (for UI design): https://www.figma.com/
-
-
-
-
-## Project Idea 4: Optimized LLM Extraction with Specialized Models
-
-### Abstract
-Enhance Extralit's document extraction accuracy and efficiency by implementing a hybrid approach that combines large language models (LLMs) with specialized smaller models for domain-specific tasks. This project will focus on optimizing prompt engineering, improving retrieval-augmented generation (RAG) techniques, and incorporating specialized NLP models for entity recognition in scientific literature. The goal is to achieve higher extraction accuracy and reliability from unstructured and structured data on a variety of document types.
-
-### Current State
-Extralit currently relies on LLM structured outputs for data extraction using LlamaIndex, which may not always have full recall on domain-specific data, and can be computationally expensive. There's an opportunity to improve extraction accuracy and efficiency by optimizing prompt engineering or incorporating specialized models for specific tasks within the extraction pipeline.
-
-### Tasks
-- Implement RAG/agentic approaches to improve context-aware schema-constrained extraction from long documents
-- Evaluate and optimize prompt engineering techniques for data extraction from unstructured text and table data
-- Experiment with Python libraries for LLM structured outputs
-- Evaluate pipeline on expert-annotated data using existing evaluation infrastructure (Langfuse) to measure accuracy, latency, and cost metrics
-- Implement structured output validation to ensure extraction consistency
-
-
-### Expected Outcomes
-- Improved extraction accuracy over full-context LLM approaches
-- Reduced computational costs through selective use of smaller specialized models
-- A flexible pipeline that can incorporate both general and specialized models
-- Comprehensive evaluation framework with performance metrics
-- Integration with Extralit's workflow orchestration system ([Project Idea #2](#project-idea-2-data-integration-pipeline-for-collaborative-data-extraction))
-- Reports of optimization techniques and benchmarking results
-
-
-### Details
-
-- Prerequisites:
-  - Knowledge of with NLP and language model implementation
-  - Experience with prompt engineering and RAG techniques implementations
-  - Skills in model evaluation and performance optimization
-  - Familiarity with scientific literature
-  - Experience with structured output parsing and validation
-- Duration: 350 hours
-- Complexity: Medium
-- Project Type: Risky/Exploratory
-- Potential Mentor(s): Jonny Tran
-
-### References
-- [BAML](https://github.com/BoundaryML/baml)
-- [Vector store search](https://docs.llamaindex.ai/en/stable/examples/vector_stores/ElasticsearchIndexDemo/)
-
-## Project Idea 5: Cloud Infrastructure and Model Serving Pipeline
-
-### Abstract
-Build a robust, scalable infrastructure for deploying Extralit's ML models and services across multiple environments, from development to production. This project will enhance existing CI/CD pipelines, extend Kubernetes orchestration on Google Cloud Platform (GCP), and create democratized deployment options through Hugging Face Spaces. The focus will be on implementing comprehensive monitoring and observability solutions while optimizing model serving performance across diverse deployment scenarios.
-
-### Current State
-Extralit uses GitHub Codespaces for development environment setup with Kubernetes and has implemented GitHub Actions for CI/CD. While infrastructure-as-code templates exist for reproducible environments, the project lacks dedicated centralized deployment monitoring and observability tools. There is a way for community users to use a lightweight version of Extralit on platforms like Hugging Face Spaces, but the current model serving infrastructure doesn't scale efficiently or is highly available.
-
-### Tasks
-- Implement comprehensive monitoring and observability solutions for ML model performance and infrastructure health
-- Extend existing Kubernetes configurations to optimize for different workload types (batch processing, real-time inference) and compute backends (CPU, GPU, TPU)
-- Create simplified deployment configurations for Hugging Face Spaces to enable community access
-- Develop performance optimization strategies for model serving in both cloud and resource-constrained environments
-- Design dashboards that provide insights into system performance, model metrics, and resource utilization
-- Automate scaling policies based on workload patterns and resource efficiency
-
-### Expected Outcomes
-- Comprehensive monitoring and observability stack integrated with Kubernetes deployments
-- Performance-optimized Kubernetes configurations for different workload types
-- Streamlined deployment process for Hugging Face Spaces with minimal resource requirements
-- Centralized logging and alerting system with actionable notifications
-- Interactive dashboards for visualizing system performance and model metrics
-- Documentation covering monitoring, scaling, and deployment optimizations
-- Performance benchmarks comparing different deployment configurations
-
-### Details
-- Prerequisites:
-  - Experience with Kubernetes and container orchestration
-  - Familiarity with observability tools (Prometheus, Grafana, etc.)
-  - Knowledge of Google Cloud Platform services
-  - Understanding of ML model serving requirements and optimization techniques
-  - Experience with monitoring infrastructure and metrics collection
-  - Familiarity with logging systems and log aggregation
-- Duration: 175 hours
-- Complexity: Medium
-- Project Type: Infrastructure/Automation
-- Potential Mentor(s): Jonny Tran
-
-### References
-- [Hugging Face Spaces Documentation](https://huggingface.co/docs/hub/spaces)
-- [Google Kubernetes Engine Documentation](https://cloud.google.com/kubernetes-engine/docs)
-- [Prometheus Documentation](https://prometheus.io/docs/introduction/overview/)
-- [Grafana Documentation](https://grafana.com/docs/)
-- [OpenTelemetry for Observability](https://opentelemetry.io/docs/)
