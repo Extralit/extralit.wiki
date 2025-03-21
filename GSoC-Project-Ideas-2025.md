@@ -1,6 +1,6 @@
-# Extralit Google Summer of Code Project Ideas (2025)
+# Extralit's Google Summer of Code Project Ideas (2025)
 
-Join us to contribute to Extralit's development this summer!
+Join us to contribute to Extralit's open-source development this summer!
 Here are the projects available for GSoC contributors:
 
 - Project #1: [Enhanced AI OCR Extraction Pipeline](#project-idea-1-enhanced-ai-ocr-extraction-pipeline)
