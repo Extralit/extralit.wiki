@@ -7,7 +7,7 @@ Here are the projects available for GSoC contributors:
 - Project #2: [Enhanced AI OCR Extraction Pipeline](#project-idea-2-enhanced-ai-ocr-extraction-pipeline)
 - Project #3: [Interactive Schema Editor UI](#project-idea-3-interactive-schema-editor-ui)
 
-Our potential mentors are [Jonny Tran, Ph.D.](https://jonny.bio) and [Dianne Ting](https://diannedesign.works).
+Our potential mentors are [Jonny Tran, Ph.D.](https://jonny.bio) ([email](mailto:nhat.c.tran@gmail.com)) and [Dianne Ting](https://diannedesign.works) ([email](mailto:dianneting.design@gmail.com)).
 
 ### Useful Links
 - GitHub: https://github.com/extralit/extralit
