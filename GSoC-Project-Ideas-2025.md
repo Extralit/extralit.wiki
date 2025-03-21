@@ -3,11 +3,9 @@
 Join us to contribute to Extralit's open-source development this summer!
 Here are the projects available for GSoC contributors:
 
-- Project #1: [Enhanced AI OCR Extraction Pipeline](#project-idea-1-enhanced-ai-ocr-extraction-pipeline)
-- Project #2: [Data Integration Pipeline for Collaborative Data Extraction](#project-idea-2-data-integration-pipeline-for-collaborative-data-extraction)
+- Project #1: [Data Integration Pipeline for Collaborative Data Extraction](#project-idea-1-data-integration-pipeline-for-collaborative-data-extraction)
+- Project #2: [Enhanced AI OCR Extraction Pipeline](#project-idea-2-enhanced-ai-ocr-extraction-pipeline)
 - Project #3: [Interactive Schema Editor UI](#project-idea-3-interactive-schema-editor-ui)
-- Project #4: [Optimized LLM Extraction with Specialized Models](#project-idea-4-optimized-llm-extraction-with-specialized-models)
-- Project #5: [Cloud Infrastructure and Model Serving Pipeline](#project-idea-5-cloud-infrastructure-and-model-serving-pipeline)
 
 ### License
 
@@ -18,7 +16,52 @@ Apache 2.0: https://github.com/extralit/extralit/blob/main/LICENSE
 https://github.com/extralit/extralit/blob/develop/CODE_OF_CONDUCT.md
 
 
-## Project Idea 1: Enhanced AI OCR Extraction Pipeline
+
+## Project Idea 1: Workflow Orchestrator for LLM-assisted Data Extraction
+
+### Abstract
+Build a unified workflow orchestrator that manages the entire extraction process from PDF preprocessing, to LLM-powered predictions, to final structured dataset creation. You'll create both the backend workflow engine and a web endpoint that allows researchers to monitor extraction progress, kickoff automated LLM extractions, track annotation history, and validate extracted data across multiple documents. The system will automatically update final datasets when annotations change, ensuring data consistency throughout the extraction lifecycle. This work will transform how researchers extract and manage scientific data.
+
+### Current State
+
+Extralit currently manages extraction through individual annotation records, but lacks a centralized system to coordinate the entire workflow. Users must rely on Python code to initialize records and track progress, with no easy way to automate AI workflows, monitor extraction status across multiple documents or automatically update datasets when schemas change or new papers are added.
+
+### Tasks
+- Design a flexible data orchestration architecture to keep track of extraction progress, pending tasks, and validation status
+- Implement an ETL pipeline that consolidates both LLM and human annotations into structured, analysis-ready datasets
+- Develop a dynamic dashboard UI that displays the status of data records
+- Create mechanisms for automatic record generation when schemas or document sets change
+- Implement data lineage tracking to link extracted data points back to source annotations
+- Build dataset versioning capabilities to track changes over time
+
+
+### Expected Outcomes
+- A complete data workflow orchestration system that allows users to add/remove documents and schemas
+- Web-based dashboard providing real-time extraction progress visualization
+- Clear data provenance tracking linking dataset values to specific annotations
+- Documentation and tutorials for using the orchestration system
+
+
+### Details
+
+- Prerequisites:
+  - Experience with data pipeline design and ETL (e.g. Pandas, SQL)
+  - Familiarity with any workflow orchestration tool (e.g. Airflow, Flyte, Metaflow, etc.)
+  - Understanding of RESTful API design
+  - Knowledge in data modeling and database design
+- Duration: 350 hours
+- Complexity: High
+- Project Type: Core development
+- Potential Mentor(s): Jonny Tran
+
+### References
+
+- [Argilla Record Annotation Documentation](https://docs.argilla.io/latest/how_to_guides/distribution/)
+- [Extralit Documentation](https://docs.extralit.ai)
+- [Metaflow Documentation](https://metaflow.org)
+
+
+## Project Idea 2: Enhanced AI OCR Extraction Pipeline
 
 ### Abstract
 
@@ -63,50 +106,6 @@ Extralit currently has table extraction capabilities using a number of Vision Tr
 - [PyMuPDF Documentation](https://pymupdf.readthedocs.io/)
 - [Table-Transformer Research](https://openaccess.thecvf.com/content/CVPR2022/html/Smock_PubTables-1M_Towards_Comprehensive_Table_Extraction_From_Unstructured_Documents_CVPR_2022_paper.html)
 
-
-
-## Project Idea 2: Data Integration Pipeline for Collaborative Data Extraction
-
-### Abstract
-Develop a unified data workflow system that orchestrates the entire extraction process from PDF ingestion to final structured dataset creation. This project involves building both the backend orchestration layer and a web-based dashboard that allows researchers to monitor extraction progress, track annotation history, and validate extracted data across multiple documents. The system will automatically update final datasets when annotations change, ensuring data consistency throughout the extraction lifecycle.
-
-### Current State
-
-Extralit currently manages extraction through individual annotation records, but lacks a centralized system to coordinate the entire workflow. Users must rely on Python code to initialize records and track progress, with no easy way to monitor extraction status across multiple documents or automatically update datasets when schemas change or new papers are added.
-
-### Tasks
-- Design a flexible data orchestration architecture that integrates with Extralit's existing components
-- Implement an ETL pipeline that consolidates annotations into structured, analysis-ready datasets
-- Develop a dynamic dashboard UI that displays extraction progress, pending tasks, and validation status
-- Create mechanisms for automatic record generation when schemas or document sets change
-- Implement data lineage tracking to link extracted data points back to source annotations
-- Build dataset versioning capabilities to track changes over time
-
-
-### Expected Outcomes
-- A complete data workflow orchestration system that allows users to add/remove documents and schemas
-- Web-based dashboard providing real-time extraction progress visualization
-- Clear data provenance tracking linking dataset values to specific annotations
-- Documentation and tutorials for using the orchestration system
-
-
-### Details
-
-- Prerequisites:
-  - Experience with data pipeline design and ETL (e.g. Pandas, SQL)
-  - Familiarity with any workflow orchestration tool (e.g. Airflow, Flyte, Metaflow, etc.)
-  - Understanding of RESTful API design
-  - Knowledge in data modeling and database design
-- Duration: 350 hours
-- Complexity: High
-- Project Type: Core development
-- Potential Mentor(s): Jonny Tran
-
-### References
-
-- [Argilla Record Annotation Documentation](https://docs.argilla.io/latest/how_to_guides/distribution/)
-- [Extralit Documentation](https://docs.extralit.ai)
-- [Metaflow Documentation](https://metaflow.org)
 
 
 ## Project Idea 3: Interactive Schema Editor UI
@@ -154,4 +153,3 @@ Currently, Extralit schemas must be defined programmatically using Python or the
 - Vue.js Documentation: https://vuejs.org/
 - Pandera Documentation: https://pandera.readthedocs.io/en/stable/dataframe_models.html
 - Figma (for UI design): https://www.figma.com/
-
