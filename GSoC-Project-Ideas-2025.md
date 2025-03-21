@@ -30,11 +30,12 @@ Extralit currently manages extraction through individual annotation records, but
 
 ### Tasks
 - Design a flexible data orchestration architecture to keep track of extraction progress, pending tasks, and validation status
-- Implement an ETL pipeline that consolidates both LLM and human annotations into structured, analysis-ready datasets
+- Improve upon an existing ETL pipeline that consolidates both LLM and human annotations into structured, analysis-ready datasets
 - Create mechanisms for automatic data record generation when the schemas or document sets change
 - Implement data lineage tracking to link extracted data points back to source annotations
 - Build dataset versioning capabilities to track changes over time
 - Stretch goal: Develop simple dashboard and UI components that displays the status of data records and previews of the data output
+
 
 ### Expected Outcomes
 - A complete data workflow orchestration system that allows users to add/remove documents and schemas and see that reflected in the final dataset output
@@ -45,10 +46,10 @@ Extralit currently manages extraction through individual annotation records, but
 ### Details
 
 - Prerequisites:
+  - Python programming skills
   - Experience with data pipeline design and ETL (e.g. Pandas, SQL)
   - Familiarity with any workflow orchestration tool (e.g. Airflow, Flyte, Metaflow, snakemake, etc.)
-  - Python programming skills
-  - Knowledge in data modeling and database design
+  - Knowledge in systems design and data modeling
 - Duration: 350 hours
 - Complexity: High
 - Project Type: Core development
