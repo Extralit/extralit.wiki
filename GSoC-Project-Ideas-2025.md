@@ -22,11 +22,11 @@ https://github.com/extralit/extralit/blob/develop/CODE_OF_CONDUCT.md
 ## Project Idea 1: Workflow Orchestrator for LLM-assisted Data Extraction
 
 ### Abstract
-Build a unified workflow orchestrator that manages the entire extraction process from PDF preprocessing, to LLM-powered predictions, to final structured dataset creation. You'll create both the backend workflow engine and a web endpoint that allows researchers to monitor extraction progress, kickoff automated LLM extractions, track annotation history, and validate extracted data across multiple documents. The system will automatically update final datasets when annotations change, ensuring data consistency throughout the extraction lifecycle. This work will transform how researchers extract and manage scientific data, while reducing information overload.
+Build a unified workflow orchestrator that manages the entire extraction process from PDF preprocessing, to LLM-powered predictions, to final structured dataset creation. You'll create both the backend workflow engine and a web endpoint that allows researchers to monitor extraction progress, kickoff automated LLM extractions, track annotation history, and validate extracted data across multiple documents. The system will automatically update final datasets when annotations change, ensuring data consistency throughout the extraction lifecycle. This work will transform how researchers extract and manage scientific data.
 
 ### Current State
 
-Extralit currently manages extraction through individual annotation records, but lacks a centralized system to coordinate the entire workflow for over the document set. Users must rely on Python code to initialize records and track progress, with no easy way to automate AI workflows, monitor extraction status across multiple documents or automatically update datasets when schemas change or new papers are added.
+Extralit currently manages extraction through individual annotation records, but lacks a centralized system to coordinate the entire workflow. Users must rely on Python code to initialize records and track progress, with no easy way to automate AI workflows, monitor extraction status across multiple documents or automatically update datasets when schemas change or new papers are added.
 
 ### Tasks
 - Design a flexible data orchestration architecture to keep track of extraction progress, pending tasks, and validation status
@@ -42,13 +42,12 @@ Extralit currently manages extraction through individual annotation records, but
 - Clear data provenance tracking linking dataset values to specific annotations
 - Documentation and tutorials for using the orchestration system
 
-
 ### Details
 
 - Prerequisites:
   - Experience with data pipeline design and ETL (e.g. Pandas, SQL)
-  - Familiarity with any workflow orchestration tool (e.g. Airflow, Flyte, Metaflow, etc.)
-  - Understanding of RESTful API design
+  - Familiarity with any workflow orchestration tool (e.g. Airflow, Flyte, Metaflow, snakemake, etc.)
+  - Python programming skills
   - Knowledge in data modeling and database design
 - Duration: 350 hours
 - Complexity: High
@@ -70,16 +69,16 @@ Scientific literature often contains critical data in complex tables and figures
 
 ### Current State
 
-Extralit currently has table extraction capabilities using a number of Vision Transformers ML models, but cannot reach 100% accuracy in extracting complex table formats, which often required additional human annotation. The extraction pipeline also can extract the body text content, but needs improvements to quickly process hundreds of research papers at cheaper costs.
+Extralit currently has table extraction capabilities using a number of Vision Transformers machine learning (ML) models, but cannot reach 100% accuracy in extracting complex table formats, which often required additional human annotation. The extraction pipeline also can extract the body text content, but needs improvements to quickly process hundreds of research papers at cheaper costs.
 
 ### Tasks
 
-- Explore Vision-Language Models (VLMs) and traditional machine learning (ML) approaches for structured text and table extraction
-- Implement a document OCR pipeline utilizing a combination of SaaS APIs, LLMs, and Vision Transformers models to better identify and extract tables in PDFs
+- Explore and experiment with Vision-Language Models (VLMs) and traditional ML approaches for structured text and table extraction
+- Implement a document OCR pipeline utilizing a combination of SaaS APIs, LLMs, and Vision Transformers models to better identify and extract content in PDFs
 - Create a post-processing pipeline to parse outputs from the extraction algorithm that preserves the document structure and headings across a variety of document layouts
 - Set up robust model serving that integrates with existing data pipeline
 - Run evaluation metrics and create performance benchmarks to measure latency, costs and accuracy against human-annotated gold standards
-- Stretch goal: Explore techniques and implement a minimum viable solution to extract data from data visualizations in figures, using LLMs
+- Stretch goal: Explore techniques using agentic LLMs to implement a minimum viable solution to accurately extract data points from data visualizations in figures
 
 ### Expected Outcomes
 
@@ -91,9 +90,9 @@ Extralit currently has table extraction capabilities using a number of Vision Tr
 ### Details
 
 - Prerequisites:
-  - Back-end software engineering experience (Python, TS)
+  - Python software development experience
+  - Basic knowledge machine learning
   - Interest in scientific document and PDF parsing libraries
-  - Basic knowledge of machine learning
   - Experience building GPU-accelerated data pipeline (optional but helpful)
   - Experience with image processing or computer vision libraries (optional but helpful)
 - Duration: 175 hours
@@ -105,6 +104,7 @@ Extralit currently has table extraction capabilities using a number of Vision Tr
 
 - [Marker Documentation](https://github.com/VikParuchuri/marker)
 - [PyMuPDF Documentation](https://pymupdf.readthedocs.io/)
+- [BAML](https://github.com/BoundaryML/baml)
 - [Table-Transformer Research](https://openaccess.thecvf.com/content/CVPR2022/html/Smock_PubTables-1M_Towards_Comprehensive_Table_Extraction_From_Unstructured_Documents_CVPR_2022_paper.html)
 
 
@@ -149,8 +149,8 @@ Currently, Extralit schemas must be defined programmatically using Python or the
 
 ### References
 
+- Pandera Documentation: https://pandera.readthedocs.io/en/stable/dataframe_models.html
 - DrawDB: https://github.com/drawdb-io/drawdb
 - Extralit Documentation: https://docs.extralit.ai
 - Vue.js Documentation: https://vuejs.org/
-- Pandera Documentation: https://pandera.readthedocs.io/en/stable/dataframe_models.html
 - Figma (for UI design): https://www.figma.com/
