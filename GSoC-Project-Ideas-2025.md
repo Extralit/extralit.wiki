@@ -51,7 +51,7 @@ Extralit currently manages extraction through individual annotation records, but
 - Duration: 350 hours
 - Complexity: High
 - Project Type: Core development
-- Potential Mentor(s): Jonny Tran
+- Potential Mentor(s): [Jonny Tran](mailto:nhat.c.tran@gmail.com), [Dianne Ting](mailto:dianneting.design@gmail.com
 
 ### References
 
@@ -97,7 +97,7 @@ Extralit currently has table extraction capabilities using a number of Vision Tr
 - Duration: 175 hours
 - Complexity: Medium
 - Project Type: Core development
-- Potential Mentor(s): Jonny Tran
+- Potential Mentor(s): [Jonny Tran](mailto:nhat.c.tran@gmail.com), [Dianne Ting](mailto:dianneting.design@gmail.com
 
 ### References
 
@@ -143,7 +143,7 @@ Currently, Extralit schemas must be defined programmatically using Python or the
   - Familiarity with data modeling and scientific review databases
 - Duration: 175 hours
 - Complexity: Medium
-- Potential Mentor(s): Jonny Tran, Dianne Ting
+- Potential Mentor(s): [Jonny Tran](mailto:nhat.c.tran@gmail.com), [Dianne Ting](mailto:dianneting.design@gmail.com
 
 ### References
 
