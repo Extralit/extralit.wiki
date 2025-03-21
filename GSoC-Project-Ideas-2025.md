@@ -6,12 +6,17 @@ Here are the projects available for GSoC contributors:
 - Project #1: [Data Integration Pipeline for Collaborative Data Extraction](#project-idea-1-data-integration-pipeline-for-collaborative-data-extraction)
 - Project #2: [Enhanced AI OCR Extraction Pipeline](#project-idea-2-enhanced-ai-ocr-extraction-pipeline)
 - Project #3: [Interactive Schema Editor UI](#project-idea-3-interactive-schema-editor-ui)
+- Project #4: [Optimized LLM Extraction with Specialized Models](#project-idea-4-optimized-llm-extraction-with-specialized-models)
+- Project #5: [Cloud Infrastructure and Model Serving Pipeline](#project-idea-5-cloud-infrastructure-and-model-serving-pipeline)
 
-Our potential mentors are [Jonny Tran, Ph.D.](https://jonny.bio) ([email](mailto:nhat.c.tran@gmail.com)) and [Dianne Ting](https://diannedesign.works) ([email](mailto:dianneting.design@gmail.com)).
+Our potential mentors are [Jonny Tran, Ph.D.](https://jonny.bio) and [Dianne Ting](https://diannedesign.works).
+
 
 ### Useful Links
 - GitHub: https://github.com/extralit/extralit
 - Docs: https://docs.extralit.ai
+- Demo: https://extralit-public-demo.hf.space
+
 
 ### License
 
@@ -58,6 +63,7 @@ Extralit currently manages extraction through individual annotation records, but
 - Complexity: High
 - Project Type: Core development
 - Potential Mentor(s): [Jonny Tran](mailto:nhat.c.tran@gmail.com), [Dianne Ting](mailto:dianneting.design@gmail.com)
+- Mentor Contact Email: nhat.c.tran@gmail.com, dianneting.design@gmail.com
 
 ### References
 
@@ -104,6 +110,7 @@ Extralit currently has table extraction capabilities using a number of Vision Tr
 - Complexity: Medium
 - Project Type: Core development
 - Potential Mentor(s): [Jonny Tran](mailto:nhat.c.tran@gmail.com), [Dianne Ting](mailto:dianneting.design@gmail.com)
+- Mentor Contact Email: nhat.c.tran@gmail.com, dianneting.design@gmail.com
 
 ### References
 
@@ -149,6 +156,7 @@ Currently, Extralit schemas must be defined programmatically using Python or the
 - Duration: 175 hours
 - Complexity: Medium
 - Potential Mentor(s): [Jonny Tran](mailto:nhat.c.tran@gmail.com), [Dianne Ting](mailto:dianneting.design@gmail.com)
+- Mentor Contact Email: nhat.c.tran@gmail.com, dianneting.design@gmail.com
 
 ### References
 
