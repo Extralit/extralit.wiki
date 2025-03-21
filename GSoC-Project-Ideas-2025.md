@@ -125,9 +125,7 @@ Currently, Extralit schemas must be defined programmatically using Python or the
 - Research and document common extraction schema patterns across 3-5 scientific domains
 - Collaborate on designing and developing a user-friendly schema creation UI, guided by insights from UX research
 - Implement a front-end interface using Vue.js/TypeScript or other web component frameworks
-- Create interactive components for defining entities, attributes, and relationships definition
-- Develop real-time validation and preview capabilities
-- Implement schema versioning and sharing features
+- Create interactive UI components for defining entities, attributes, and relationships definition with real-time validation, schema versioning, and preview capabilities
 - Integrate with Extralit's backend APIs
 - Stretch goal: Add LLM-powered suggestions to auto-complete schema fields based on context
 
@@ -143,7 +141,7 @@ Currently, Extralit schemas must be defined programmatically using Python or the
 - Prerequisites:
   - Experience with Vue.js and/or React for building interactive web applications
   - Knowledge of UI/UX design process
-  - Familiarity with data modeling and scientific review databases
+  - Familiarity with data modeling, ideally in the scientific domain
 - Duration: 175 hours
 - Complexity: Medium
 - Potential Mentor(s): [Jonny Tran](mailto:nhat.c.tran@gmail.com), [Dianne Ting](mailto:dianneting.design@gmail.com)
