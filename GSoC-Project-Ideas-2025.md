@@ -9,6 +9,11 @@ Here are the projects available for GSoC contributors:
 
 Our potential mentors are [Jonny Tran, Ph.D.](https://jonny.bio) and [Dianne Ting](https://diannedesign.works).
 
+### Useful Links
+- GitHub: https://github.com/extralit/extralit
+- Docs: https://docs.extralit.ai
+- Demo: https://extralit-public-demo.hf.space
+
 ### License
 
 Apache 2.0: https://github.com/extralit/extralit/blob/main/LICENSE
