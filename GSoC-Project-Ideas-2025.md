@@ -12,7 +12,6 @@ Our potential mentors are [Jonny Tran, Ph.D.](https://jonny.bio) and [Dianne Tin
 ### Useful Links
 - GitHub: https://github.com/extralit/extralit
 - Docs: https://docs.extralit.ai
-- Demo: https://extralit-public-demo.hf.space
 
 ### License
 
