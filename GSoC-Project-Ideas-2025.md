@@ -6,6 +6,8 @@ Here are the projects available for GSoC contributors:
 - Project #1: [Enhanced AI OCR Extraction Pipeline](#project-idea-1-enhanced-ai-ocr-extraction-pipeline)
 - Project #2: [Data Integration Pipeline for Collaborative Data Extraction](#project-idea-2-data-integration-pipeline-for-collaborative-data-extraction)
 - Project #3: [Interactive Schema Editor UI](#project-idea-3-interactive-schema-editor-ui)
+- Project #4: [Optimized LLM Extraction with Specialized Models](#project-idea-4-optimized-llm-extraction-with-specialized-models)
+- Project #5: [Cloud Infrastructure and Model Serving Pipeline](#project-idea-5-cloud-infrastructure-and-model-serving-pipeline)
 
 ### License
 
@@ -107,7 +109,6 @@ Extralit currently manages extraction through individual annotation records, but
 - [Metaflow Documentation](https://metaflow.org)
 
 
-
 ## Project Idea 3: Interactive Schema Editor UI
 
 ### Abstract
@@ -131,11 +132,10 @@ Currently, Extralit schemas must be defined programmatically using Python or the
 
 ### Expected Outcomes
 
-- A fully functional visual schema editor integrated with Extralit web app
-- UI support for 90% schema features available in the schema definition language
-- User documentation and tutorials for the schema editor
-- Usability testing results and improvements based on feedback
+- An easy-to-use visual schema editor integrated within Extralit web app
+- Interactive web forms supporting 90% schema features available in the schema definition language, including complex scientific data relationships, domain-specific constraints, and advanced data validation rules
 - Comprehensive test suite ensuring reliability and correctness
+- User testing results demonstrating significant efficiency improvements over code-based schema definition
 
 ### Details
 
@@ -154,3 +154,4 @@ Currently, Extralit schemas must be defined programmatically using Python or the
 - Vue.js Documentation: https://vuejs.org/
 - Pandera Documentation: https://pandera.readthedocs.io/en/stable/dataframe_models.html
 - Figma (for UI design): https://www.figma.com/
+
