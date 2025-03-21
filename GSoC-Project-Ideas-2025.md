@@ -160,6 +160,7 @@ Currently, Extralit schemas must be defined programmatically using Python or the
 
 - Pandera Documentation: https://pandera.readthedocs.io/en/stable/dataframe_models.html
 - DrawDB: https://github.com/drawdb-io/drawdb
+- JSON-editor: https://json-editor.github.io/json-editor/
 - Extralit Documentation: https://docs.extralit.ai
 - Vue.js Documentation: https://vuejs.org/
 - Figma (for UI design): https://www.figma.com/
