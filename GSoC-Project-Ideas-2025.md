@@ -20,24 +20,23 @@ https://github.com/extralit/extralit/blob/develop/CODE_OF_CONDUCT.md
 ## Project Idea 1: Workflow Orchestrator for LLM-assisted Data Extraction
 
 ### Abstract
-Build a unified workflow orchestrator that manages the entire extraction process from PDF preprocessing, to LLM-powered predictions, to final structured dataset creation. You'll create both the backend workflow engine and a web endpoint that allows researchers to monitor extraction progress, kickoff automated LLM extractions, track annotation history, and validate extracted data across multiple documents. The system will automatically update final datasets when annotations change, ensuring data consistency throughout the extraction lifecycle. This work will transform how researchers extract and manage scientific data.
+Build a unified workflow orchestrator that manages the entire extraction process from PDF preprocessing, to LLM-powered predictions, to final structured dataset creation. You'll create both the backend workflow engine and a web endpoint that allows researchers to monitor extraction progress, kickoff automated LLM extractions, track annotation history, and validate extracted data across multiple documents. The system will automatically update final datasets when annotations change, ensuring data consistency throughout the extraction lifecycle. This work will transform how researchers extract and manage scientific data, while reducing information overload.
 
 ### Current State
 
-Extralit currently manages extraction through individual annotation records, but lacks a centralized system to coordinate the entire workflow. Users must rely on Python code to initialize records and track progress, with no easy way to automate AI workflows, monitor extraction status across multiple documents or automatically update datasets when schemas change or new papers are added.
+Extralit currently manages extraction through individual annotation records, but lacks a centralized system to coordinate the entire workflow for over the document set. Users must rely on Python code to initialize records and track progress, with no easy way to automate AI workflows, monitor extraction status across multiple documents or automatically update datasets when schemas change or new papers are added.
 
 ### Tasks
 - Design a flexible data orchestration architecture to keep track of extraction progress, pending tasks, and validation status
 - Implement an ETL pipeline that consolidates both LLM and human annotations into structured, analysis-ready datasets
-- Develop a dynamic dashboard UI that displays the status of data records
-- Create mechanisms for automatic record generation when schemas or document sets change
+- Create mechanisms for automatic data record generation when the schemas or document sets change
 - Implement data lineage tracking to link extracted data points back to source annotations
 - Build dataset versioning capabilities to track changes over time
-
+- Stretch goal: Develop simple dashboard and UI components that displays the status of data records and previews of the data output
 
 ### Expected Outcomes
-- A complete data workflow orchestration system that allows users to add/remove documents and schemas
-- Web-based dashboard providing real-time extraction progress visualization
+- A complete data workflow orchestration system that allows users to add/remove documents and schemas and see that reflected in the final dataset output
+- An API endpoint providing real-time extraction progress
 - Clear data provenance tracking linking dataset values to specific annotations
 - Documentation and tutorials for using the orchestration system
 
