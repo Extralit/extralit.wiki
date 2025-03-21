@@ -6,8 +6,6 @@ Here are the projects available for GSoC contributors:
 - Project #1: [Data Integration Pipeline for Collaborative Data Extraction](#project-idea-1-data-integration-pipeline-for-collaborative-data-extraction)
 - Project #2: [Enhanced AI OCR Extraction Pipeline](#project-idea-2-enhanced-ai-ocr-extraction-pipeline)
 - Project #3: [Interactive Schema Editor UI](#project-idea-3-interactive-schema-editor-ui)
-- Project #4: [Optimized LLM Extraction with Specialized Models](#project-idea-4-optimized-llm-extraction-with-specialized-models)
-- Project #5: [Cloud Infrastructure and Model Serving Pipeline](#project-idea-5-cloud-infrastructure-and-model-serving-pipeline)
 
 Our potential mentors are [Jonny Tran, Ph.D.](https://jonny.bio) and [Dianne Ting](https://diannedesign.works).
 
