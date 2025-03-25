@@ -9,7 +9,6 @@ Here are the projects available for GSoC contributors:
 
 Our potential mentors are [Jonny Tran, Ph.D.](https://jonny.bio) and [Dianne Ting](https://diannedesign.works).
 
-
 ### Useful Links
 - GitHub: https://github.com/extralit/extralit
 - Docs: https://docs.extralit.ai
@@ -112,10 +111,10 @@ Extralit currently has table extraction capabilities using a number of Vision Tr
 
 ### References
 
-- [Marker Documentation](https://github.com/VikParuchuri/marker)
-- [PyMuPDF Documentation](https://pymupdf.readthedocs.io/)
-- [BAML](https://github.com/BoundaryML/baml)
-- [Table-Transformer Research](https://openaccess.thecvf.com/content/CVPR2022/html/Smock_PubTables-1M_Towards_Comprehensive_Table_Extraction_From_Unstructured_Documents_CVPR_2022_paper.html)
+- Marker documentation: https://github.com/VikParuchuri/marker
+- PyMuPDF documentation: https://pymupdf.readthedocs.io/
+- Prompt engineering tools: [BAML](https://github.com/BoundaryML/baml)
+- Table-Transformer research: [paper](https://openaccess.thecvf.com/content/CVPR2022/html/Smock_PubTables-1M_Towards_Comprehensive_Table_Extraction_From_Unstructured_Documents_CVPR_2022_paper.html)
 
 
 
@@ -158,10 +157,10 @@ Currently, Extralit schemas must be defined programmatically using Python or the
 
 ### References
 
-- Pandera Documentation: https://pandera.readthedocs.io/en/stable/dataframe_models.html
+- Pandera documentation: https://pandera.readthedocs.io/en/stable/dataframe_models.html
 - DrawDB: https://github.com/drawdb-io/drawdb
 - JSON-editor: https://json-editor.github.io/json-editor/
-- Extralit Documentation: https://docs.extralit.ai
-- Vue.js Documentation: https://vuejs.org/
+- Extralit documentation: https://docs.extralit.ai
+- Vue.js documentation: https://vuejs.org/
 - Figma (for UI design): https://www.figma.com/
 
