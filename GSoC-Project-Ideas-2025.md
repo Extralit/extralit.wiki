@@ -68,6 +68,7 @@ Extralit currently manages extraction through individual annotation records, but
 - [Argilla Record Annotation Documentation](https://docs.argilla.io/latest/how_to_guides/distribution/)
 - [Argilla Webhooks](https://docs.argilla.io/latest/how_to_guides/webhooks/?h=webhook)
 - [Extralit Documentation](https://docs.extralit.ai)
+- [Dataset aggregation function](https://github.com/extralit/extralit/blob/develop/argilla/src/extralit/pipeline/ingest/paper.py#L78)
 - [Metaflow Documentation](https://metaflow.org)
 
 
